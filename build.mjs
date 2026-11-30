@@ -97,14 +97,14 @@ async function emitInstallable(fragment) {
     '<link rel="manifest" href="manifest.webmanifest">\n<link rel="apple-touch-icon" href="apple-touch-icon.png">\n' +
     '<meta name="apple-mobile-web-app-capable" content="yes">\n<meta name="mobile-web-app-capable" content="yes">\n' +
     '<meta name="apple-mobile-web-app-title" content="Lift Ledger">\n<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">\n' +
-    '<meta name="theme-color" content="#07080a">\n' +
+    '<meta name="theme-color" content="#000000">\n' +
     `<style>${HOST_RESET}</style>\n</head>\n<body>\n` +
     fragment.replace(/<title>.*?<\/title>\n/, '') +
     "<script>if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});\n" +
     'if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});<' + '/script>\n</body>\n</html>\n';
   const manifest = {
     name: TITLE, short_name: 'Lift Ledger', description: 'Workout plan, tracker and notes',
-    start_url: './', scope: './', display: 'standalone', background_color: '#07080a', theme_color: '#07080a',
+    start_url: './', scope: './', display: 'standalone', background_color: '#000000', theme_color: '#000000',
     icons: [192, 512].map((n) => ({ src: `icon-${n}.png`, sizes: `${n}x${n}`, type: 'image/png', purpose: 'any maskable' })),
   };
   // Network first so updates arrive when online; the cached copy opens the app offline.
