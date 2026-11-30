@@ -1,50 +1,50 @@
 /* Layout: phone-first single column (max 640px) under a compact sticky header, with a fixed
    bottom tab bar. From 960px up the tab bar becomes a left rail.
 
-   Look: one committed dark theme, a city at night under a searchlight. Near-black gunmetal
-   surfaces, a single signal yellow for actions, progress and records, and cold steel blue
-   for secondary data. Green and red stay reserved for good and bad. Primary buttons and
-   badges have cut corners.
+   Look: plain black. No background images, glows or gradients. Gold is the one accent for
+   actions, progress, records and good news; red is the second accent for secondary data and
+   for warnings. Everything else is black and neutral grey. Primary buttons and badges have
+   cut corners.
 
    Type: Big Shoulders Display (tall, industrial caps) for headings, labels and every number
    you read mid-set; Barlow for running text. */
 
 :root {
   color-scheme: dark;
-  --bg: #07080a;
-  --surface: #101216;
-  --surface-2: #191c22;
-  --surface-3: #242830;
-  --ink: #f3f4f6;
-  --ink-2: #b6bcc7;
-  --ink-3: #7d8593;
-  --line: #22262e;
-  --line-strong: #3a404c;
+  --bg: #000000;
+  --surface: #0b0b0b;
+  --surface-2: #151515;
+  --surface-3: #202020;
+  --ink: #f5f5f5;
+  --ink-2: #bdbdbd;
+  --ink-3: #858585;
+  --line: #222222;
+  --line-strong: #3a3a3a;
   --overlay: rgba(0, 0, 0, 0.72);
 
-  --accent: #ffd60a;
-  --accent-strong: #ffe14d;
+  --accent: #e8b923;
+  --accent-strong: #f3c94a;
   --on-accent: #0a0a0a;
-  --accent-text: #ffd60a;
-  --accent-soft: #262105;
-  --glow: rgba(255, 214, 10, 0.11);
-  --green: #4ccb7f;
-  --green-soft: #10291b;
-  --on-green: #06170d;
-  --blue: #86abcf;
-  --blue-soft: #15202b;
-  --red: #ff6b5e;
-  --red-soft: #3a1614;
+  --accent-text: #e8b923;
+  --accent-soft: #1f1806;
+  --glow: transparent;
+  --green: #e8b923;
+  --green-soft: #1f1806;
+  --on-green: #0a0a0a;
+  --blue: #e0403a;
+  --blue-soft: #2a0d0c;
+  --red: #e0403a;
+  --red-soft: #2a0d0c;
   --on-red: #1c0603;
 
-  --series-1: #ffd60a;
-  --series-2: #86abcf;
-  --series-3: #4ccb7f;
-  --series-4: #ff6b5e;
-  --chart-grid: #1f232a;
-  --chart-axis: #7d8593;
+  --series-1: #e8b923;
+  --series-2: #e0403a;
+  --series-3: #8a6d14;
+  --series-4: #8c2420;
+  --chart-grid: #1c1c1c;
+  --chart-axis: #858585;
 
-  --focus: #ffe14d;
+  --focus: #f3c94a;
   --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.5);
   --shadow-2: 0 12px 36px rgba(0, 0, 0, 0.7);
   --cut: 10px;

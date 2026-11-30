@@ -1,5 +1,5 @@
-.card { background: linear-gradient(180deg, #14171c, var(--surface) 70%); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .045), var(--shadow-1); border: 1px solid var(--line); border-radius: var(--r-lg); padding: var(--sp-4); display: flex; flex-direction: column; gap: var(--sp-3); min-width: 0; }
-.card.accent { border-color: var(--accent); background: linear-gradient(180deg, #2c2606, var(--accent-soft)); }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-lg); padding: var(--sp-4); display: flex; flex-direction: column; gap: var(--sp-3); min-width: 0; }
+.card.accent { border-color: var(--accent); background: var(--accent-soft); }
 .card-head { display: flex; align-items: flex-start; justify-content: space-between; gap: var(--sp-3); min-width: 0; }
 .card-head > div { min-width: 0; }
 .subcard { background: var(--surface-2); border-radius: var(--r-md); padding: var(--sp-3); display: flex; flex-direction: column; gap: var(--sp-3); }
@@ -8,7 +8,7 @@
   font-weight: 600; display: inline-flex; align-items: center; justify-content: center; gap: 6px; text-align: center; }
 .btn.sm { min-height: 38px; padding: 0 12px; font-size: var(--fs-sm); }
 .btn.block { width: 100%; }
-.btn.primary { background: linear-gradient(180deg, var(--accent-strong), var(--accent)); border: 0; color: var(--on-accent); border-radius: 0; font: 800 1.15rem var(--font-display); letter-spacing: .06em; text-transform: uppercase;
+.btn.primary { background: var(--accent); border: 0; color: var(--on-accent); border-radius: 0; font: 800 1.15rem var(--font-display); letter-spacing: .06em; text-transform: uppercase;
   clip-path: polygon(var(--cut) 0, 100% 0, 100% calc(100% - var(--cut)), calc(100% - var(--cut)) 100%, 0 100%, 0 var(--cut)); }
 .btn.primary.sm { font-size: 1rem; --cut: 7px; }
 .btn.primary:focus-visible { outline-offset: -4px; outline-color: var(--on-accent); }
@@ -41,7 +41,7 @@
 .field { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
 .field > span { font-size: var(--fs-sm); font-weight: 500; color: var(--ink-2); }
 input[type="text"], input[type="search"], select, textarea { width: 100%; min-width: 0; min-height: var(--tap); border: 1px solid var(--line-strong); border-radius: var(--r-md);
-  background: #0b0d10; padding: 8px 12px; font-size: 1rem; }
+  background: #000; padding: 8px 12px; font-size: 1rem; }
 textarea { resize: vertical; line-height: var(--lh-body); }
 .num-in { font-family: var(--font-display) !important; font-size: var(--fs-h3) !important; font-weight: 600; font-variant-numeric: tabular-nums; text-align: center; padding-inline: 4px !important; }
 .title-in { font: 600 var(--fs-h3) var(--font-display) !important; }
@@ -51,7 +51,7 @@ textarea { resize: vertical; line-height: var(--lh-body); }
 .checkline { display: flex; align-items: center; gap: 10px; min-height: 40px; }
 .checkline input { width: 22px; height: 22px; accent-color: var(--blue); flex: none; }
 .seg { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; border: 1px solid var(--line-strong); border-radius: var(--r-md); overflow: hidden; }
-.seg button { border: 0; background: #0b0d10; min-height: 44px; font-weight: 600; color: var(--ink-2); padding: 0 4px; }
+.seg button { border: 0; background: #000; min-height: 44px; font-weight: 600; color: var(--ink-2); padding: 0 4px; }
 .seg button[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); }
 .seg.five button { font-size: var(--fs-sm); }
 
