@@ -17,7 +17,7 @@
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800&family=Barlow:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
-/* Layout: one column app, max 1120px. Header (mark, name, save status, Add), four tabs, then the view.
+/* Layout: one column app, max 1120px. Header (name, save status, Add), four tabs, then the view.
    The calendar is the home view: month grid on the left, the selected day and spending patterns
    on the right; everything stacks to one column on a phone.
    Look: plain black. No background images, glows or gradients. Gold is the main accent and
@@ -61,7 +61,6 @@ p { margin: 0; }
 
 .top { display: flex; align-items: center; gap: 10px 14px; flex-wrap: wrap; }
 .brand { font: 800 1.7rem/1 var(--font-display); letter-spacing: .06em; text-transform: uppercase; margin-right: auto; display: flex; align-items: center; gap: 10px; }
-.mark { width: 36px; height: 23px; flex: none; fill: var(--accent); }
 .brand span span { color: var(--accent); }
 .chip { border: 1px solid var(--line); background: transparent; border-radius: 999px; padding: 4px 10px;
   font-size: .78rem; color: var(--ink-2); display: inline-flex; align-items: center; gap: 6px; }
@@ -240,7 +239,7 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 0; width: 100%; }
 
 <div class="wrap">
   <header class="top">
-    <div class="brand"><svg class="mark" viewBox="6 22 88 56" aria-hidden="true"><path d="M50 37 54 27 58 37 68 33 74 25 78 32 94 30 88 52 79 45 72 63 62 52 50 76 38 52 28 63 21 45 12 52 6 30 22 32 26 25 32 33 42 37 46 27Z"/></svg><span>Pocket <span>Ledger</span></span></div>
+    <div class="brand"><span>Pocket <span>Ledger</span></span></div>
     <span id="chip"></span>
     <button class="btn quiet sm" data-action="settings" id="btn-settings">Settings</button>
     <button class="btn primary" data-action="add" id="btn-add">+ Add</button>

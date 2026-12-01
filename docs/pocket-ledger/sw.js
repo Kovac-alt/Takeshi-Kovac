@@ -1,4 +1,4 @@
-const CACHE = 'pocket-ledger-mx3daui6';
+const CACHE = 'pocket-ledger-mx595dhg';
 const SHELL = ['./', 'manifest.webmanifest', 'icon-192.png', 'apple-touch-icon.png'];
 self.addEventListener('install', (e) => e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting())));
 self.addEventListener('activate', (e) => e.waitUntil(caches.keys()
